@@ -1,0 +1,6 @@
+# This repository holds only the README. The application code is published at
+# https://github.com/Himadri-Biswas/Cap-frontend
+/Cap-frontend-main/
+
+# Local copy of the project report
+*.pdf
